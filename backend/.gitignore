@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+virenv/
+env/
+*.pkl
+
+# Environment
+.env
+.python-version
+
+# macOS
+.DS_Store
